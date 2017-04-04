@@ -1,3 +1,3 @@
 Welcome to the practica wiki!
 
-hola mundo
+hola mundo mi primera wiki
